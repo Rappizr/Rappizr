@@ -1,13 +1,11 @@
-<!-- Hero Card: Foto di Kiri, Teks & Typing Animation di Kanan -->
+<!-- Hero Card: Foto di Kiri, Custom Animated SVG di Kanan -->
 <table>
   <tr>
-    <td width="150px" align="center" valign="middle">
-      <img src="https://github.com/Rappizr.png" width="130px" alt="Mukhammad Raffi Zabra" />
+    <td width="160px" align="center" valign="middle">
+      <img src="https://github.com/Rappizr.png" width="145px" alt="Mukhammad Raffi Zabra" />
     </td>
     <td valign="middle">
-      <h2>MUKHAMMAD RAFFI ZABRA</h2>
-      <p><b>Full-Stack Developer • Network Engineer • Ex-Intern @ Jatayu.id</b></p>
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=1000&color=CBA6F7&vCenter=true&width=580&height=30&lines=Building+scalable+web+applications+%26+enterprise+event+networks;Next.js+%E2%80%A2+React+%E2%80%A2+Laravel+%E2%80%A2+PostgreSQL+%E2%80%A2+Cisco+%E2%80%A2+MikroTik+%E2%80%A2+Proxmox" alt="Typing SVG" />
+      <img src="./hero.svg" width="100%" alt="Mukhammad Raffi Zabra Banner" />
     </td>
   </tr>
 </table>

@@ -1,0 +1,70 @@
+<svg width="720" height="165" viewBox="0 0 720 165" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="720" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111520" />
+      <stop offset="55%" stop-color="#1A1D2E" />
+      <stop offset="100%" stop-color="#272643" />
+    </linearGradient>
+
+    
+    <radialGradient id="glow-accent" cx="75%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#CBA6F7" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#89B4FA" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#111520" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="border-grad" x1="0" y1="0" x2="720" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#89B4FA" />
+      <stop offset="50%" stop-color="#CBA6F7" />
+      <stop offset="100%" stop-color="#94E2D5" />
+    </linearGradient>
+
+    
+    <clipPath id="typing-clip">
+      <rect x="32" y="105" width="0" height="32">
+        <animate attributeName="width" values="0;540;540;0" keyTimes="0;0.45;0.85;1" dur="6s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <style>
+      .title {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 26px;
+        font-weight: 800;
+        fill: #F8FAFC;
+        letter-spacing: 1.4px;
+      }
+      .subtitle {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        fill: #A6ADC8;
+      }
+      .tagline {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13.5px;
+        font-weight: 500;
+        fill: #CDD6F4;
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="1.5" y="1.5" width="717" height="162" rx="14" fill="url(#bg-grad)" stroke="url(#border-grad)" stroke-width="1.8" />
+  <rect x="1.5" y="1.5" width="717" height="162" rx="14" fill="url(#glow-accent)" />
+
+  
+  <text x="32" y="58" class="title">MUKHAMMAD RAFFI ZABRA</text>
+  <text x="32" y="86" class="subtitle">Full-Stack Developer  •  Network Engineer  •  Ex-Intern @ Jatayu.id</text>
+
+  
+  <text x="32" y="126" class="tagline" clip-path="url(#typing-clip)">Building scalable web applications &amp; enterprise event networks</text>
+
+  
+  <rect x="32" y="112" width="2.5" height="18" rx="1" fill="#CBA6F7">
+    <animate attributeName="x" values="32;572;572;32" keyTimes="0;0.45;0.85;1" dur="6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite" />
+  </rect>
+</svg>
