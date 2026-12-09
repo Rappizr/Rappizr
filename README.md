@@ -1,14 +1,7 @@
-<!-- Hero Card: Foto di Kiri, Custom Animated SVG di Kanan -->
-<table>
-  <tr>
-    <td width="160px" align="center" valign="middle">
-      <img src="https://github.com/Rappizr.png" width="145px" alt="Mukhammad Raffi Zabra" />
-    </td>
-    <td valign="middle">
-      <img src="./hero.svg" width="100%" alt="Mukhammad Raffi Zabra Banner" />
-    </td>
-  </tr>
-</table>
+<!-- Hero Card (Foto Bulat + Gradient Banner + Typing Animation) -->
+<div align="center">
+  <img src="./hero.svg" width="100%" alt="Mukhammad Raffi Zabra" />
+</div>
 
 <!-- Soft Pastel Social Bar -->
 <p align="left">
