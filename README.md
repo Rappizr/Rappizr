@@ -22,7 +22,7 @@
 - 🎓 Mahasiswa **Teknik Informatika** di **Politeknik Negeri Malang (POLINEMA)** '25
 - 💻 Fokus pada pengembangan **Full-Stack Web**, **Desktop Application**, dan **Database Management**
 - 🚀 Saat ini sedang mengembangkan **JATAYU** (Sistem Manajemen Aset & Pemakaian Perangkat) serta **SITEMAN-KOS**
-- 🌱 Terus mengeksplorasi arsitektur cloud, infrastruktur server Linux, dan pengembangan aplikasi modern
+- 🌱 Terus mengeplorasi arsitektur cloud, infrastruktur server Linux, dan pengembangan aplikasi modern
 
 ---
 
@@ -49,7 +49,10 @@
 **Database & Infrastructure**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/NuraHost-0052CC?style=for-the-badge&logo=server&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" />
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
@@ -61,8 +64,8 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Rappizr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rappizr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=Rappizr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Rappizr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </div>
 
 <div align="center">
