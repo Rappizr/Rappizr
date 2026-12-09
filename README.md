@@ -1,6 +1,6 @@
 <!-- Typing Header Banner -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Mukhammad+Raffi+Zabra+%F0%9F%91%8B;Informatics+Engineering+Student+%40+POLINEMA;Full-Stack+Web+%26+Desktop+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Mukhammad+Raffi+Zabra+%F0%9F%91%8B;Informatics+Engineering+Student+%40+POLINEMA;Full-Stack+Developer+%26+Network+Engineer" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -20,9 +20,8 @@
 ### 👨‍💻 Tentang Saya
 
 - 🎓 Mahasiswa **Teknik Informatika** di **Politeknik Negeri Malang (POLINEMA)** '25
-- 💻 Fokus pada pengembangan **Full-Stack Web**, **Desktop Application**, dan **Database Management**
-- 🚀 Saat ini sedang mengembangkan **JATAYU** (Sistem Manajemen Aset & Pemakaian Perangkat) serta **SITEMAN-KOS**
-- 🌱 Terus mengeplorasi arsitektur cloud, infrastruktur server Linux, dan pengembangan aplikasi modern
+- 💻 Fokus pada pengembangan **Full-Stack Web**, **Desktop Application**, **Database Management**, dan **Network Engineering**
+- 🌱 Terus mengeksplorasi arsitektur cloud, infrastruktur jaringan & server Linux, serta pengembangan aplikasi modern
 
 ---
 
@@ -46,7 +45,7 @@
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 </p>
 
-**Database & Infrastructure**
+**Database, Networking & Infrastructure**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
