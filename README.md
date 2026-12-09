@@ -1,109 +1,130 @@
-<!-- Animated Wave Banner -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:0369A1,100:38BDF8&height=200&section=header&text=Mukhammad%20Raffi%20Zabra&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=twinkling" alt="Header Banner" />
-</div>
+<!-- Hero Card: Foto di Kiri, Teks & Typing Animation di Kanan -->
+<table>
+  <tr>
+    <td width="150px" align="center" valign="middle">
+      <img src="https://github.com/Rappizr.png" width="130px" alt="Mukhammad Raffi Zabra" />
+    </td>
+    <td valign="middle">
+      <h2>MUKHAMMAD RAFFI ZABRA</h2>
+      <p><b>Full-Stack Developer • Network Engineer • Ex-Intern @ Jatayu.id</b></p>
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=1000&color=CBA6F7&vCenter=true&width=580&height=30&lines=Building+scalable+web+applications+%26+enterprise+event+networks;Next.js+%E2%80%A2+React+%E2%80%A2+Laravel+%E2%80%A2+PostgreSQL+%E2%80%A2+Cisco+%E2%80%A2+MikroTik+%E2%80%A2+Proxmox" alt="Typing SVG" />
+    </td>
+  </tr>
+</table>
 
-<!-- Animated Typing Subtitle -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+Web+Developer+%E2%80%A2+IT+Network+Engineer;Architecting+Modern+Web+Apps+with+Next.js%2C+React+%26+Laravel;Deploying+Enterprise+Networks+with+Cisco%2C+MikroTik+%26+Proxmox" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<!-- Social Bar -->
-<p align="center">
+<!-- Soft Pastel Social Bar -->
+<p align="left">
   <a href="https://www.linkedin.com/in/mukhammadraffizabra">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-89B4FA?style=for-the-badge&logo=linkedin&logoColor=11111B" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Rappizr">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-CBA6F7?style=for-the-badge&logo=github&logoColor=11111B" alt="GitHub" />
   </a>
   <a href="https://www.instagram.com/rappizr/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-F5C2E7?style=for-the-badge&logo=instagram&logoColor=11111B" alt="Instagram" />
   </a>
   <a href="mailto:mukhammadraffi5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-A6E3A1?style=for-the-badge&logo=gmail&logoColor=11111B" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Rappizr&label=Views&color=94E2D5&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<br/>
-
-<!-- Professional Bio -->
-<div align="center">
-  <p>
-    Information Technology undergraduate at <b>Politeknik Negeri Malang (POLINEMA)</b> with a technical foundation in Network & Application Systems (SIJA).<br/>
-    Specializing in end-to-end web engineering—from single-tenant e-commerce platforms to enterprise management systems—backed by hands-on experience in high-availability event networking and NOC operations.
-  </p>
-</div>
-
----
-
-### 🛠️ Tech Stack & Capabilities
-
-<div align="center">
-
-#### 💻 Software Development
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,vite,php,laravel,java,py,dart&perline=11" alt="Development Stack" />
-</p>
-
-#### 🗄️ Database & Cloud Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,vercel,cloudflare,linux,git&perline=8" alt="Database and Cloud Stack" />
-</p>
-
-#### 🌐 Networking & Virtualization
-<p>
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
-  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik" />
-  <img src="https://img.shields.io/badge/Managed_Switch-0F172A?style=for-the-badge" alt="Managed Switch" />
-  <img src="https://img.shields.io/badge/Proxmox_VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox VE" />
-  <img src="https://img.shields.io/badge/NuraHost-0052CC?style=for-the-badge" alt="NuraHost" />
-</p>
-
-</div>
+<!-- 2-Column Bento: Overview & Education -->
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <h4>👨‍💻 Engineering Overview</h4>
+      <ul>
+        <li>Applied Bachelor's (D4) in Information Technology at <b>POLINEMA</b></li>
+        <li>Full-Stack Web Engineering (<b>Next.js, React, TypeScript, Laravel</b>)</li>
+        <li>Network & Virtualization (<b>Cisco, MikroTik, Managed Switch, Proxmox</b>)</li>
+        <li>Technical & Event Operations at <b>HMTI Polinema</b></li>
+      </ul>
+    </td>
+    <td width="48%" valign="top">
+      <h4>🎓 Education</h4>
+      <ul>
+        <li>
+          <b>Politeknik Negeri Malang (POLINEMA)</b> <code>2025 – Present</code><br/>
+          <sub>Applied Bachelor's (D4), Information Technology</sub>
+        </li>
+        <br/>
+        <li>
+          <b>SMK Negeri 1 Dlanggu</b> <code>2021 – 2025</code><br/>
+          <sub>System Informatics, Networking & Applications (SIJA)</sub>
+        </li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 💼 Experience
 
-**Full-Stack Web Developer** · *Freelance* `Aug 2026 – Present`
-<br/>
-Architected and delivered a single-tenant e-commerce platform from the ground up using **Next.js, React, TypeScript, and PostgreSQL**. Built and refactored back-end logic and relational databases for internal web applications—including **SIGATRA** (inventory management), **NEXUS NIAGA** (digital archive), and centralized boarding house management systems—using **PHP, Laravel, MySQL, and Supabase**.
+- **Full-Stack Web Developer — Freelance** `Aug 2026 – Present`
+  <br/>
+  Architected and delivered a single-tenant e-commerce platform from the ground up using **Next.js, React, TypeScript, and PostgreSQL**. Built and refactored back-end logic and relational databases for internal web systems—including **SIGATRA** (inventory management), **NEXUS NIAGA** (digital archive), and centralized boarding house management—using **PHP, Laravel, MySQL, and Supabase**.
 
-<br/>
+- **IT Network Engineer & NOC Technician — Jatayu** `Jun 2024 – Nov 2025`
+  <br/>
+  Designed, deployed, and monitored large-scale event network infrastructures (**MikroTik routers, managed switches, enterprise APs, and Starlink**) for major venues including **Jazz Traffic Festival 2024**, **SINOX-01**, **Beauty Care Exhibition** (Grand City Mall Surabaya), and Ministerial Delegations at Balai Pemuda.
 
-**IT Network Engineer & NOC Technician** · *Jatayu* `Jun 2024 – Nov 2025`
-<br/>
-Designed, deployed, and monitored large-scale event network infrastructures (**MikroTik routers, managed switches, enterprise APs, and Starlink**) for major venues including **Jazz Traffic Festival 2024**, **SINOX-01**, **Beauty Care Exhibition** (Grand City Mall Surabaya), and Ministerial Delegations at Balai Pemuda.
-
-<br/>
-
-**Technical & Event Operations** · *HMTI Polinema* `Feb 2026 – Present`
-<br/>
-Led technical and operational execution as **Head of Events** (Intercomp × PLAY IT), **Head of Technical Support** (Dies Natalis), and **Head Operator** (Pemilu Raya HMTI, National Seminars).
+- **Technical & Event Operations — HMTI Polinema** `Feb 2026 – Present`
+  <br/>
+  Led technical and operational execution as **Head of Events** (Intercomp × PLAY IT), **Head of Technical Support** (Dies Natalis), and **Head Operator** (Pemilu Raya HMTI, National Seminars).
 
 ---
 
-### 🎓 Education
+### 🛠️ Tech Stack
 
-- **Politeknik Negeri Malang (POLINEMA)** — *Applied Bachelor's (D4), Information Technology* `2025 – Present`
-- **SMK Negeri 1 Dlanggu** — *System Informatics, Networking & Applications (SIJA)* `2021 – 2025`
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <b>💻 Software Development</b><br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-1E1E2E?style=flat-square&logo=typescript&logoColor=89B4FA" />
+      <img src="https://img.shields.io/badge/JavaScript-1E1E2E?style=flat-square&logo=javascript&logoColor=F9E2AF" />
+      <img src="https://img.shields.io/badge/Next.js-1E1E2E?style=flat-square&logo=nextdotjs&logoColor=CDD6F4" />
+      <img src="https://img.shields.io/badge/React-1E1E2E?style=flat-square&logo=react&logoColor=89DCEB" />
+      <img src="https://img.shields.io/badge/Tailwind-1E1E2E?style=flat-square&logo=tailwindcss&logoColor=94E2D5" />
+      <img src="https://img.shields.io/badge/Vite-1E1E2E?style=flat-square&logo=vite&logoColor=CBA6F7" />
+      <img src="https://img.shields.io/badge/PHP-1E1E2E?style=flat-square&logo=php&logoColor=B4BEFE" />
+      <img src="https://img.shields.io/badge/Laravel-1E1E2E?style=flat-square&logo=laravel&logoColor=F38BA8" />
+      <img src="https://img.shields.io/badge/Java-1E1E2E?style=flat-square&logo=openjdk&logoColor=FAB387" />
+      <img src="https://img.shields.io/badge/Python-1E1E2E?style=flat-square&logo=python&logoColor=89B4FA" />
+      <img src="https://img.shields.io/badge/Dart-1E1E2E?style=flat-square&logo=dart&logoColor=74C7EC" />
+    </td>
+    <td width="33%" valign="top">
+      <b>🗄️ Database & Cloud</b><br/><br/>
+      <img src="https://img.shields.io/badge/PostgreSQL-1E1E2E?style=flat-square&logo=postgresql&logoColor=89B4FA" />
+      <img src="https://img.shields.io/badge/MySQL-1E1E2E?style=flat-square&logo=mysql&logoColor=74C7EC" />
+      <img src="https://img.shields.io/badge/Supabase-1E1E2E?style=flat-square&logo=supabase&logoColor=A6E3A1" />
+      <img src="https://img.shields.io/badge/Firebase-1E1E2E?style=flat-square&logo=firebase&logoColor=F9E2AF" />
+      <img src="https://img.shields.io/badge/Vercel-1E1E2E?style=flat-square&logo=vercel&logoColor=CDD6F4" />
+      <img src="https://img.shields.io/badge/Cloudflare-1E1E2E?style=flat-square&logo=cloudflare&logoColor=FAB387" />
+      <img src="https://img.shields.io/badge/Ubuntu-1E1E2E?style=flat-square&logo=ubuntu&logoColor=FAB387" />
+      <img src="https://img.shields.io/badge/Git-1E1E2E?style=flat-square&logo=git&logoColor=F38BA8" />
+    </td>
+    <td width="33%" valign="top">
+      <b>🌐 Networking & Virtualization</b><br/><br/>
+      <img src="https://img.shields.io/badge/Cisco-1E1E2E?style=flat-square&logo=cisco&logoColor=89DCEB" />
+      <img src="https://img.shields.io/badge/MikroTik-1E1E2E?style=flat-square&logo=mikrotik&logoColor=CDD6F4" />
+      <img src="https://img.shields.io/badge/Managed_Switch-1E1E2E?style=flat-square" />
+      <img src="https://img.shields.io/badge/Proxmox_VE-1E1E2E?style=flat-square&logo=proxmox&logoColor=FAB387" />
+      <img src="https://img.shields.io/badge/NuraHost-1E1E2E?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=Rappizr&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Rappizr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=Rappizr&show_icons=true&theme=catppuccin_mocha&hide_border=true&hide_rank=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Rappizr&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rappizr&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
-<!-- Animated Footer Wave -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0369A1,100:090D16&height=100&section=footer" alt="Footer Banner" />
+  <img src="https://streak-stats.demolab.com?user=Rappizr&theme=catppuccin-mocha&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
