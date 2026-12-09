@@ -128,3 +128,11 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Rappizr&theme=catppuccin-mocha&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
+
+---
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Rappizr/Rappizr/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</div>
